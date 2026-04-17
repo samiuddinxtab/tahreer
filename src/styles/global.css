@@ -1,0 +1,103 @@
+:root {
+  --font-urdu: 'Mehr Nastaliq Web', 'Noto Nastaliq Urdu', serif;
+  --font-arabic: 'Amiri', 'Noto Sans Arabic', sans-serif;
+  --font-latin: 'Inter', system-ui, sans-serif;
+  
+  --color-bg: #fafafa;
+  --color-surface: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #666666;
+  --color-border: #e0e0e0;
+  --color-primary: #2c5f2d;
+  --color-primary-light: #4a8a4c;
+  --color-accent: #97bc62;
+  
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-urdu);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--color-primary);
+}
+
+main {
+  flex: 1;
+  padding: var(--spacing-lg);
+}
+
+.editor {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  min-height: 400px;
+  padding: var(--spacing-md);
+}
+
+.editor .cm-editor {
+  height: 100%;
+  font-family: var(--font-urdu);
+  font-size: 1.25rem;
+}
+
+.editor .cm-content {
+  padding: var(--spacing-sm);
+  direction: rtl;
+  text-align: right;
+}
+
+.editor .cm-line {
+  padding: var(--spacing-xs) 0;
+}
+
+.editor .cm-focused {
+  outline: none;
+}
+
+.editor .cm-placeholder {
+  color: var(--color-text-muted);
+  font-style: italic;
+}
