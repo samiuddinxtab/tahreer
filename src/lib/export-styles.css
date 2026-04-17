@@ -1,0 +1,95 @@
+:root {
+  --export-bg: #ffffff;
+  --export-text: #1a1a1a;
+  --export-muted: #666;
+  --export-primary: #2c5f2d;
+  --export-border: #e0e0e0;
+}
+
+.export-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--export-bg);
+  color: var(--export-text);
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.export-header {
+  border-bottom: 2px solid var(--export-primary);
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+.export-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--export-primary);
+  margin: 0;
+}
+
+.export-meta {
+  color: var(--export-muted);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.export-content {
+  white-space: pre-wrap;
+}
+
+.export-content h1, .export-content h2, .export-content h3 {
+  color: var(--export-primary);
+  border-bottom: 1px solid var(--export-border);
+  padding-bottom: 0.3rem;
+}
+
+.export-content pre {
+  background: #f4f4f4;
+  padding: 1rem;
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+.export-content code {
+  background: #f4f4f4;
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-family: 'Fira Code', monospace;
+}
+
+.export-content blockquote {
+  border-left: 4px solid var(--export-border);
+  padding-left: 1rem;
+  color: var(--export-muted);
+  font-style: italic;
+}
+
+.export-content ul, .export-content ol {
+  padding-left: 2rem;
+}
+
+.export-content li {
+  margin-bottom: 0.5rem;
+}
+
+.export-footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--export-border);
+  color: var(--export-muted);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+@media print {
+  .export-container {
+    max-width: 100%;
+    margin: 0;
+  }
+  
+  body {
+    background: white;
+    color: black;
+  }
+}
